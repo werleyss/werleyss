@@ -131,10 +131,9 @@ Tecnologias em estudo:
 
 ## 📊 GitHub
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=werleyss&show_icons=true&theme=dark&hide_border=true"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=werleyss&layout=compact&theme=dark&hide_border=true"/>
-</p>
+![GitHub followers](https://img.shields.io/github/followers/werleyss?style=for-the-badge)
+![GitHub stars](https://img.shields.io/github/stars/werleyss?style=for-the-badge)
+![GitHub repos](https://img.shields.io/badge/Repositories-11-181717?style=for-the-badge&logo=github)
 
 ---
 
